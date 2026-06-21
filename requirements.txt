@@ -1,0 +1,59 @@
+# requirements.txt — ALL FREE LIBRARIES
+
+# Core UI
+rich==13.7.0                    # Beautiful terminal UI
+prompt_toolkit==3.0.43          # Advanced input handling
+click==8.1.7                    # CLI framework
+
+# AI Providers (all free tier available)
+groq==0.9.0                     # Groq SDK (FREE - fastest)
+google-generativeai==0.5.4      # Gemini (FREE tier)
+openai==1.30.0                  # OpenAI compatible (also works with free alternatives)
+anthropic==0.28.0               # Anthropic SDK
+mistralai==0.4.2                # Mistral SDK
+
+# HTTP & Network
+httpx==0.27.0                   # Async HTTP client
+aiohttp==3.9.5                  # Async HTTP
+requests==2.31.0                # Sync HTTP
+websockets==12.0                # WebSocket support
+
+# Async & Parallel
+asyncio                         # Built-in
+concurrent-futures              # Built-in    
+aiofiles==23.2.1                # Async file operations
+
+# Data & Storage
+cryptography==42.0.5            # API key encryption
+python-dotenv==1.0.1            # .env support
+pydantic==2.7.1                 # Data validation
+sqlite3                         # Built-in DB
+diskcache==5.6.3                # Disk-based caching
+
+# Parsing & Analysis
+beautifulsoup4==4.12.3          # HTML parsing
+lxml==5.2.1                     # XML parsing
+PyYAML==6.0.1                   # YAML support
+toml==0.10.2                    # TOML support
+jinja2==3.1.4                   # Template engine
+
+# Security & Encoding
+base64                          # Built-in
+hashlib                         # Built-in
+jwt==1.3.1                      # JWT analysis
+dnspython==2.6.1                # DNS operations
+
+# File & System
+pathlib                         # Built-in
+watchdog==4.0.0                 # File watching
+psutil==5.9.8                   # System info
+platformdirs==4.2.2             # Cross-platform dirs
+
+# GitHub Integration
+PyGithub==2.3.0                 # GitHub API (free)
+gitpython==3.1.43               # Git operations
+
+# Formatting & Output
+pygments==2.18.0                # Syntax highlighting
+markdown==3.6                   # Markdown rendering
+tabulate==0.9.0                 # Table formatting
